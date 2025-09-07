@@ -1,0 +1,11 @@
+streamlit
+pydantic
+python-dotenv
+langchain
+langchain-openai
+langchain-google-genai
+langchain-core
+serpapi
+python-dateutil
+langgraph
+google-search-results
